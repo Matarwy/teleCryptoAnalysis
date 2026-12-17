@@ -1,3 +1,7 @@
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 # List of tickers. Leave empty to request all the updated tickers on binance.
 # List with multiple intervals if desired: 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 6h, 8h, 12h, 1d, 3d, 1w, 1M
 # Number of periods to analise
